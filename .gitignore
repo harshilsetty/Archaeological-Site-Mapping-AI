@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.cache
+
+runs/detect/predict*
+runs/detect/train*/labels.cache
+
+.dist/
+
+# OS
+.DS_Store
+Thumbs.db
